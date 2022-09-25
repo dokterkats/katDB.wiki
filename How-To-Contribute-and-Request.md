@@ -26,5 +26,5 @@ I will then update the spreadsheet myself.
 
 To submit an game request, do one of the following:
 
-    Message Dokterkat#7493 with the following information: Game name, Platform(Oculus/Steam)
-    Enter this [form](https://docs.google.com/forms/d/e/1FAIpQLSeDn0oKex0_4pimI7VM2yDv2NdpnQ5aCRGjnDV5PXSyZYR-ew/viewform?usp=sf_link)
+1. Message Dokterkat#7493 with the following information: Game name, Platform(Oculus/Steam)
+2. Enter this [form](https://docs.google.com/forms/d/e/1FAIpQLSeDn0oKex0_4pimI7VM2yDv2NdpnQ5aCRGjnDV5PXSyZYR-ew/viewform?usp=sf_link)
